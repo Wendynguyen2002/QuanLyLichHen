@@ -1,0 +1,336 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|d:\\hoc_ki_ii\\project_dotnet\\quanlylichhen\\bll\\truycapbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:bll\\truycapbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dto\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dto\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\groupmeeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\groupmeeting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\bll\\lichhenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:bll\\lichhenbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formtaolich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formtaolich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formtaolich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formtaolich.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\qllh_db.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\qllh_db.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dto\\yeucaulichdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dto\\yeucaulichdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\dal\\lichhendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:dal\\lichhendal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\view\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:view\\formdangky.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39340220-7170-4E7D-B73A-9967522B7CA5}|QuanLyLichHen.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormTaoLich.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormTaoLich.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormTaoLich.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormTaoLich.cs",
+              "RelativeToolTip": "VIEW\\FormTaoLich.cs",
+              "ViewState": "AgIAAHwBAAAAAAAAAAAYwJEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T18:43:14.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\MainForm.cs",
+              "RelativeDocumentMoniker": "VIEW\\MainForm.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\MainForm.cs",
+              "RelativeToolTip": "VIEW\\MainForm.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAArwIkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:28:40.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LichHenBLL.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\BLL\\LichHenBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\LichHenBLL.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\BLL\\LichHenBLL.cs",
+              "RelativeToolTip": "BLL\\LichHenBLL.cs",
+              "ViewState": "AgIAAM8BAAAAAAAAAAArwM4BAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T06:04:24.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GroupMeeting.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\GroupMeeting.cs",
+              "RelativeDocumentMoniker": "DAL\\GroupMeeting.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\GroupMeeting.cs",
+              "RelativeToolTip": "DAL\\GroupMeeting.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:12:30.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppointmentDTO.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\AppointmentDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\AppointmentDTO.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\AppointmentDTO.cs",
+              "RelativeToolTip": "DTO\\AppointmentDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:37:08.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TruyCapBLL.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\BLL\\TruyCapBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\TruyCapBLL.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\BLL\\TruyCapBLL.cs",
+              "RelativeToolTip": "BLL\\TruyCapBLL.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T07:47:16.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\MainForm.cs",
+              "RelativeDocumentMoniker": "VIEW\\MainForm.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\MainForm.cs [Design]",
+              "RelativeToolTip": "VIEW\\MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:19:52.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormTaoLich.cs [Design]",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormTaoLich.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormTaoLich.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormTaoLich.cs [Design]",
+              "RelativeToolTip": "VIEW\\FormTaoLich.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:19:59.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "QLLH_DB.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\QLLH_DB.edmx",
+              "RelativeDocumentMoniker": "DAL\\QLLH_DB.edmx",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\QLLH_DB.edmx [Diagram1]",
+              "RelativeToolTip": "DAL\\QLLH_DB.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-04-28T12:12:10.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\Appointment.cs",
+              "RelativeDocumentMoniker": "DAL\\Appointment.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\Appointment.cs",
+              "RelativeToolTip": "DAL\\Appointment.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwB4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:34:20.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Reminder.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\Reminder.cs",
+              "RelativeDocumentMoniker": "DAL\\Reminder.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\Reminder.cs",
+              "RelativeToolTip": "DAL\\Reminder.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:12:51.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\User.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\User.cs",
+              "RelativeToolTip": "DAL\\User.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:12:59.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:31:22.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormDangKy.cs [Design]",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormDangKy.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormDangKy.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormDangKy.cs [Design]",
+              "RelativeToolTip": "VIEW\\FormDangKy.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:19:55.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "YeuCauLichDTO.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\YeuCauLichDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\YeuCauLichDTO.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DTO\\YeuCauLichDTO.cs",
+              "RelativeToolTip": "DTO\\YeuCauLichDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:33:35.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LichHenDAL.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\LichHenDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\LichHenDAL.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\DAL\\LichHenDAL.cs",
+              "RelativeToolTip": "DAL\\LichHenDAL.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T05:25:18.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FormLogin.cs [Design]",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormLogin.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormLogin.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormLogin.cs [Design]",
+              "RelativeToolTip": "VIEW\\FormLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T02:19:57.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormLogin.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormLogin.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormLogin.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormLogin.cs",
+              "RelativeToolTip": "VIEW\\FormLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:22:34.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormDangKy.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormDangKy.cs",
+              "RelativeDocumentMoniker": "VIEW\\FormDangKy.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\VIEW\\FormDangKy.cs",
+              "RelativeToolTip": "VIEW\\FormDangKy.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAcwCoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T03:31:48.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Hoc_ki_II\\Project_dotNet\\QuanLyLichHen\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T04:40:11.57Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

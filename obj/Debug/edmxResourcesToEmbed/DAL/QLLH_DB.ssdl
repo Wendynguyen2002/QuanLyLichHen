@@ -1,0 +1,151 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="QuanLyCalendarModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="Appointments">
+    <Key>
+      <PropertyRef Name="AppID" />
+    </Key>
+    <Property Name="AppID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AppName" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="AppLocation" Type="nvarchar" MaxLength="200" />
+    <Property Name="StartTime" Type="datetime" Nullable="false" />
+    <Property Name="EndTime" Type="datetime" Nullable="false" />
+    <Property Name="OwnerID" Type="int" Nullable="false" />
+  </EntityType>
+  <EntityType Name="GroupMeetings">
+    <Key>
+      <PropertyRef Name="GroupID" />
+    </Key>
+    <Property Name="GroupID" Type="int" Nullable="false" />
+    <Property Name="MeetingLink" Type="nvarchar" MaxLength="500" />
+  </EntityType>
+  <EntityType Name="Reminder">
+    <Key>
+      <PropertyRef Name="ReID" />
+    </Key>
+    <Property Name="ReID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AppID" Type="int" Nullable="false" />
+    <Property Name="ThoiGianNhacTruoc" Type="int" Nullable="false" />
+    <Property Name="StatusThongBao" Type="bit" />
+  </EntityType>
+  <EntityType Name="sysdiagrams">
+    <Key>
+      <PropertyRef Name="diagram_id" />
+    </Key>
+    <Property Name="name" Type="nvarchar" MaxLength="128" Nullable="false" />
+    <Property Name="principal_id" Type="int" Nullable="false" />
+    <Property Name="diagram_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="version" Type="int" />
+    <Property Name="definition" Type="varbinary(max)" />
+  </EntityType>
+  <EntityType Name="ThanhVienGroup">
+    <Key>
+      <PropertyRef Name="GroupID" />
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="GroupID" Type="int" Nullable="false" />
+    <Property Name="UserID" Type="int" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UserName" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="SDT" Type="varchar" MaxLength="100" />
+  </EntityType>
+  <Association Name="FK__Appointme__Owner__3A81B327">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="Appointments" Type="Self.Appointments" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Appointments">
+        <PropertyRef Name="OwnerID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__GroupMeet__Group__3D5E1FD2">
+    <End Role="Appointments" Type="Self.Appointments" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="GroupMeetings" Type="Self.GroupMeetings" Multiplicity="0..1" />
+    <ReferentialConstraint>
+      <Principal Role="Appointments">
+        <PropertyRef Name="AppID" />
+      </Principal>
+      <Dependent Role="GroupMeetings">
+        <PropertyRef Name="GroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Reminder__AppID__5DCAEF64">
+    <End Role="Appointments" Type="Self.Appointments" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="Reminder" Type="Self.Reminder" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Appointments">
+        <PropertyRef Name="AppID" />
+      </Principal>
+      <Dependent Role="Reminder">
+        <PropertyRef Name="AppID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThanhVien__Group__403A8C7D">
+    <End Role="GroupMeetings" Type="Self.GroupMeetings" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Role="ThanhVienGroup" Type="Self.ThanhVienGroup" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="GroupMeetings">
+        <PropertyRef Name="GroupID" />
+      </Principal>
+      <Dependent Role="ThanhVienGroup">
+        <PropertyRef Name="GroupID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__ThanhVien__UserI__412EB0B6">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="ThanhVienGroup" Type="Self.ThanhVienGroup" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="ThanhVienGroup">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="QuanLyCalendarModelStoreContainer">
+    <EntitySet Name="Appointments" EntityType="Self.Appointments" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GroupMeetings" EntityType="Self.GroupMeetings" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Reminder" EntityType="Self.Reminder" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="sysdiagrams" EntityType="Self.sysdiagrams" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ThanhVienGroup" EntityType="Self.ThanhVienGroup" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__Appointme__Owner__3A81B327" Association="Self.FK__Appointme__Owner__3A81B327">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Appointments" EntitySet="Appointments" />
+    </AssociationSet>
+    <AssociationSet Name="FK__GroupMeet__Group__3D5E1FD2" Association="Self.FK__GroupMeet__Group__3D5E1FD2">
+      <End Role="Appointments" EntitySet="Appointments" />
+      <End Role="GroupMeetings" EntitySet="GroupMeetings" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Reminder__AppID__5DCAEF64" Association="Self.FK__Reminder__AppID__5DCAEF64">
+      <End Role="Appointments" EntitySet="Appointments" />
+      <End Role="Reminder" EntitySet="Reminder" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThanhVien__Group__403A8C7D" Association="Self.FK__ThanhVien__Group__403A8C7D">
+      <End Role="GroupMeetings" EntitySet="GroupMeetings" />
+      <End Role="ThanhVienGroup" EntitySet="ThanhVienGroup" />
+    </AssociationSet>
+    <AssociationSet Name="FK__ThanhVien__UserI__412EB0B6" Association="Self.FK__ThanhVien__UserI__412EB0B6">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="ThanhVienGroup" EntitySet="ThanhVienGroup" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1d583f05063346b1808afccbc00543a9" Name="Diagram1">
+        <EntityTypeShape EntityType="QuanLyCalendarModel.Appointment" Width="1.5" PointX="0.75" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyCalendarModel.GroupMeeting" Width="1.5" PointX="3.875" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyCalendarModel.sysdiagram" Width="1.5" PointX="0.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="QuanLyCalendarModel.User" Width="1.5" PointX="6.625" PointY="0.5" IsExpanded="true" />
+        <AssociationConnector Association="QuanLyCalendarModel.FK__Appointme__Owner__3A81B327" ManuallyRouted="false" />
+        <AssociationConnector Association="QuanLyCalendarModel.FK__GroupMeet__Group__3D5E1FD2" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="QuanLyCalendarModel.Reminder" Width="1.5" PointX="3.125" PointY="5.125" />
+        <AssociationConnector Association="QuanLyCalendarModel.FK__Reminder__AppID__5DCAEF64" />
+        <EntityTypeShape EntityType="QuanLyCalendarModel.ThanhVienGroup" Width="1.5" PointX="8.5" PointY="3.25" />
+        <AssociationConnector Association="QuanLyCalendarModel.FK__ThanhVien__Group__403A8C7D" />
+        <AssociationConnector Association="QuanLyCalendarModel.FK__ThanhVien__UserI__412EB0B6" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
